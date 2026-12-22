@@ -1,0 +1,13 @@
+.env
+node_modules/
+oracleJdk-27/
+.vercel/
+.DS_Store
+Thumbs.db
+*.log
+completed project.html
+completed project_files/
+finally done project.html
+finally done project_files/
+finished.html
+finished_files/
