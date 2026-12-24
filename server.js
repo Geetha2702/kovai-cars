@@ -10,6 +10,10 @@ const port = Number(process.env.PORT || 3000);
 app.use(express.json({ limit: "100kb" }));
 app.use(express.static(__dirname));
 
+app.get("/", (_req, res) => {
+  res.sendFile(path.join(__dirname, "index.html"));
+});
+
 const smtpHost = (process.env.SMTP_HOST || "smtp.gmail.com").trim();
 const smtpPort = Number(process.env.SMTP_PORT || 465);
 const smtpSecure = process.env.SMTP_SECURE !== undefined
