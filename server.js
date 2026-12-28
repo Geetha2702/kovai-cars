@@ -14,6 +14,10 @@ app.get("/", (_req, res) => {
   res.sendFile(path.join(__dirname, "index.html"));
 });
 
+app.get("/api/health", (_req, res) => {
+  res.json({ ok: true, service: "kovai-cars", smtpConfigured: missingEnv.length === 0 });
+});
+
 const smtpHost = (process.env.SMTP_HOST || "smtp.gmail.com").trim();
 const smtpPort = Number(process.env.SMTP_PORT || 465);
 const smtpSecure = process.env.SMTP_SECURE !== undefined
