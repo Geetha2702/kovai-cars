@@ -1851,21 +1851,49 @@ function authModal() {
             <button class="pass-toggle" type="button" id="authPassToggle" aria-label="Show password" aria-pressed="false">${icons.eye}</button>
           </div>
         </div>
+        <div id="confirmPassField" style="display:none">
+          <label for="authConfirmPass">Confirm password</label>
+          <div class="input-icon-wrap has-toggle">
+            <span class="field-icon">${icons.lock}</span>
+            <input id="authConfirmPass" name="confirmPassword" type="password" minlength="6" placeholder="Re-enter your password" autocomplete="new-password">
+            <button class="pass-toggle" type="button" id="authConfirmToggle" aria-label="Show confirm password" aria-pressed="false">${icons.eye}</button>
+          </div>
+          <small class="field-hint" id="passMatchHint" aria-live="polite"></small>
+        </div>
         <button class="btn btn-primary" id="authSubmit" type="submit">Sign in</button>
       </form>
     </div>
   `;
   modal.showModal();
 
-  const passInput = $("#authPass");
-  const passToggle = $("#authPassToggle");
-  passToggle.onclick = () => {
-    const showing = passInput.type === "password";
-    passInput.type = showing ? "text" : "password";
-    passToggle.innerHTML = showing ? icons.eyeOff : icons.eye;
-    passToggle.setAttribute("aria-label", showing ? "Hide password" : "Show password");
-    passToggle.setAttribute("aria-pressed", String(showing));
+  const wirePassToggle = (input, toggle, label) => {
+    toggle.onclick = () => {
+      const showing = input.type === "password";
+      input.type = showing ? "text" : "password";
+      toggle.innerHTML = showing ? icons.eyeOff : icons.eye;
+      toggle.setAttribute("aria-label", showing ? `Hide ${label}` : `Show ${label}`);
+      toggle.setAttribute("aria-pressed", String(showing));
+    };
   };
+
+  const passInput = $("#authPass");
+  const confirmInput = $("#authConfirmPass");
+  const matchHint = $("#passMatchHint");
+  wirePassToggle(passInput, $("#authPassToggle"), "password");
+  wirePassToggle(confirmInput, $("#authConfirmToggle"), "confirm password");
+
+  const updateMatchHint = () => {
+    if (mode !== "signup" || !confirmInput.value) {
+      matchHint.textContent = "";
+      matchHint.className = "field-hint";
+      return;
+    }
+    const matches = passInput.value === confirmInput.value;
+    matchHint.textContent = matches ? "Passwords match" : "Passwords do not match";
+    matchHint.className = `field-hint ${matches ? "ok" : "err"}`;
+  };
+  passInput.addEventListener("input", updateMatchHint);
+  confirmInput.addEventListener("input", updateMatchHint);
 
   const renderMode = () => {
     document.querySelectorAll(".auth-tab").forEach(tab => tab.classList.toggle("active", tab.dataset.mode === mode));
@@ -1880,6 +1908,10 @@ function authModal() {
     $("#phoneField").style.display = mode === "admin" ? "none" : "block";
     $("#phoneLabel").textContent = mode === "signup" ? "Contact number" : "Contact number (optional)";
     $("#authPhone").required = mode === "signup";
+    $("#confirmPassField").style.display = mode === "signup" ? "block" : "none";
+    confirmInput.required = mode === "signup";
+    if (mode !== "signup") confirmInput.value = "";
+    updateMatchHint();
     $("#authPass").setAttribute("autocomplete", mode === "signup" ? "new-password" : "current-password");
     $("#authSubmit").textContent = mode === "admin" ? "Admin sign in" : mode === "signup" ? "Create account" : "Sign in";
   };
@@ -1909,6 +1941,12 @@ function authModal() {
         toast("Invalid admin credentials", "error");
       }
     } else if (mode === "signup") {
+      if (d.password !== d.confirmPassword) {
+        updateMatchHint();
+        confirmInput.focus();
+        toast("Passwords do not match", "error");
+        return;
+      }
       const u = store("Kovai Users") || [];
       if (u.some(x => String(x.email || "").toLowerCase() === d.email)) {
         toast("Email already registered", "error");
@@ -1918,6 +1956,7 @@ function authModal() {
         toast("Contact number already registered", "error");
         return;
       }
+      delete d.confirmPassword;
       u.push(d);
       store("Kovai Users", u);
       toast("Account created! Please sign in.");

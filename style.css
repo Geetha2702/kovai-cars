@@ -4368,3 +4368,18 @@ dialog.dialog-wide {
   width: 18px;
   height: 18px;
 }
+
+.field-hint {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  margin-top: 6px;
+}
+
+.field-hint.ok {
+  color: var(--success);
+}
+
+.field-hint.err {
+  color: var(--danger);
+}
