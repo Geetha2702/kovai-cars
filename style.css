@@ -4311,3 +4311,60 @@ dialog.dialog-wide {
   }
 }
 
+
+/* ---------- Auth Input Icons & Password Eye Toggle ---------- */
+.input-icon-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon-wrap > .field-icon {
+  position: absolute;
+  left: 13px;
+  width: 17px;
+  height: 17px;
+  color: var(--muted);
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.input-icon-wrap > .field-icon svg {
+  width: 17px;
+  height: 17px;
+}
+
+.input-icon-wrap input {
+  padding-left: 40px;
+}
+
+.input-icon-wrap.has-toggle input {
+  padding-right: 44px;
+}
+
+.pass-toggle {
+  position: absolute;
+  right: 6px;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-xs);
+  background: transparent;
+  color: var(--muted);
+  display: grid;
+  place-items: center;
+  transition: color 0.18s var(--ease), background 0.18s var(--ease);
+}
+
+.pass-toggle:hover {
+  color: var(--ink);
+  background: var(--cream);
+}
+
+.pass-toggle svg {
+  width: 18px;
+  height: 18px;
+}

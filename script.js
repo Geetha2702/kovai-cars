@@ -222,7 +222,11 @@ const icons = {
   compare: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>`,
   share: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>`,
   download: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>`,
-  whatsapp: `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.86 9.86 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.17c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.39-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.57.12.17 1.75 2.67 4.24 3.74.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.17-.48-.29z"/></svg>`
+  whatsapp: `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.86 9.86 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.17c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.39-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.57.12.17 1.75 2.67 4.24 3.74.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.17-.48-.29z"/></svg>`,
+  eye: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>`,
+  eyeOff: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg>`,
+  lock: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>`,
+  user: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>`
 };
 
 const $ = s => document.querySelector(s);
@@ -1767,7 +1771,7 @@ function authModal() {
       <div class="modal-inner">
         <span class="eyebrow">My Garage</span>
         <h2>${esc(currentUser.name || "Your Account")}</h2>
-        <p class="modal-sub">${esc(currentUser.email)}</p>
+        <p class="modal-sub">${esc(currentUser.email)}${currentUser.phone ? ` · ${esc(currentUser.phone)}` : ""}</p>
 
         <div class="acct-section">
           <h4>Saved Shortlist (${savedList.length})</h4>
@@ -1820,15 +1824,32 @@ function authModal() {
       <form class="form" id="authForm">
         <div id="nameField" style="display:none">
           <label for="authName">Full name</label>
-          <input id="authName" name="name" placeholder="Your full name">
+          <div class="input-icon-wrap">
+            <span class="field-icon">${icons.user}</span>
+            <input id="authName" name="name" placeholder="Your full name" autocomplete="name">
+          </div>
+        </div>
+        <div id="phoneField">
+          <label for="authPhone" id="phoneLabel">Contact number</label>
+          <div class="input-icon-wrap">
+            <span class="field-icon">${icons.phone}</span>
+            <input id="authPhone" name="phone" type="tel" pattern="[0-9+\\s-]{10,15}" placeholder="e.g. 96004 95307" autocomplete="tel">
+          </div>
         </div>
         <div>
-          <label for="authEmail">Email</label>
-          <input id="authEmail" name="email" type="email" placeholder="you@example.com" required>
+          <label for="authEmail" id="emailLabel">Email</label>
+          <div class="input-icon-wrap">
+            <span class="field-icon">${icons.mail}</span>
+            <input id="authEmail" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+          </div>
         </div>
         <div>
           <label for="authPass">Password</label>
-          <input id="authPass" name="password" type="password" minlength="6" placeholder="Minimum 6 characters" required>
+          <div class="input-icon-wrap has-toggle">
+            <span class="field-icon">${icons.lock}</span>
+            <input id="authPass" name="password" type="password" minlength="6" placeholder="Minimum 6 characters" autocomplete="current-password" required>
+            <button class="pass-toggle" type="button" id="authPassToggle" aria-label="Show password" aria-pressed="false">${icons.eye}</button>
+          </div>
         </div>
         <button class="btn btn-primary" id="authSubmit" type="submit">Sign in</button>
       </form>
@@ -1836,17 +1857,33 @@ function authModal() {
   `;
   modal.showModal();
 
+  const passInput = $("#authPass");
+  const passToggle = $("#authPassToggle");
+  passToggle.onclick = () => {
+    const showing = passInput.type === "password";
+    passInput.type = showing ? "text" : "password";
+    passToggle.innerHTML = showing ? icons.eyeOff : icons.eye;
+    passToggle.setAttribute("aria-label", showing ? "Hide password" : "Show password");
+    passToggle.setAttribute("aria-pressed", String(showing));
+  };
+
   const renderMode = () => {
     document.querySelectorAll(".auth-tab").forEach(tab => tab.classList.toggle("active", tab.dataset.mode === mode));
     $("#authTitle").textContent = mode === "admin" ? "Administrator" : mode === "signup" ? "Create account" : "Sign in";
     $("#authSub").textContent = mode === "admin"
       ? "Manage inventory, enquiries, and test drive requests."
       : mode === "signup"
-        ? "Create a customer account to get started."
-        : "Access your Kovai Cars account.";
+        ? "Create a customer account with your contact number, email & password."
+        : "Sign in with your contact number, email, and password.";
     $("#nameField").style.display = mode === "signup" ? "block" : "none";
+    $("#authName").required = mode === "signup";
+    $("#phoneField").style.display = mode === "admin" ? "none" : "block";
+    $("#phoneLabel").textContent = mode === "signup" ? "Contact number" : "Contact number (optional)";
+    $("#authPhone").required = mode === "signup";
+    $("#authPass").setAttribute("autocomplete", mode === "signup" ? "new-password" : "current-password");
     $("#authSubmit").textContent = mode === "admin" ? "Admin sign in" : mode === "signup" ? "Create account" : "Sign in";
   };
+  renderMode();
 
   document.querySelectorAll(".auth-tab").forEach(tab => {
     tab.onclick = () => {
@@ -1858,6 +1895,10 @@ function authModal() {
   $("#authForm").onsubmit = e => {
     e.preventDefault();
     const d = Object.fromEntries(new FormData(e.target));
+    d.email = String(d.email || "").trim().toLowerCase();
+    d.phone = String(d.phone || "").trim();
+    const normPhone = p => String(p || "").replace(/\D/g, "").slice(-10);
+
     if (mode === "admin") {
       if (d.email === "admin@kovaicars.in" && d.password === "admin123") {
         store("Kovai AdminLoggedIn", true);
@@ -1869,8 +1910,12 @@ function authModal() {
       }
     } else if (mode === "signup") {
       const u = store("Kovai Users") || [];
-      if (u.some(x => x.email === d.email)) {
+      if (u.some(x => String(x.email || "").toLowerCase() === d.email)) {
         toast("Email already registered", "error");
+        return;
+      }
+      if (d.phone && u.some(x => x.phone && normPhone(x.phone) === normPhone(d.phone))) {
+        toast("Contact number already registered", "error");
         return;
       }
       u.push(d);
@@ -1879,7 +1924,11 @@ function authModal() {
       mode = "signin";
       renderMode();
     } else {
-      const u = (store("Kovai Users") || []).find(x => x.email === d.email && x.password === d.password);
+      const u = (store("Kovai Users") || []).find(x =>
+        String(x.email || "").toLowerCase() === d.email &&
+        x.password === d.password &&
+        (!d.phone || !x.phone || normPhone(x.phone) === normPhone(d.phone))
+      );
       if (u) {
         store("Kovai LoggedInUser", u);
         syncLoginLabel();
